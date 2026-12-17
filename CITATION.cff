@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "GWR and MGWR of food security in Papua Province, 2023"
+authors:
+  - family-names: Situmeang
+    given-names: Radian Januari
+    affiliation: "Department of Statistics, Universitas Cenderawasih, Jayapura, Indonesia"
+license: MIT
+date-released: 2026-12-17

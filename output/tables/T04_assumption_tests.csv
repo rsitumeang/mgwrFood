@@ -1,0 +1,4 @@
+"test","statistic","p_value"
+"Shapiro-Wilk (normality)",0.9739,0.6694
+"Breusch-Pagan (heterogeneity)",14.665,0.0405
+"Moran's I on OLS residuals",-0.1404,0.7838
